@@ -1,0 +1,6 @@
+aiogram>=3.0.0
+sqlalchemy[asyncio]
+aiosqlite
+google-generativeai
+python-dotenv
+pydantic-settings
